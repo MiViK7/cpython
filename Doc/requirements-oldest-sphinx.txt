@@ -23,7 +23,7 @@ Jinja2==3.1.4
 MarkupSafe==3.0.1
 packaging==24.1
 Pygments==2.18.0
-requests==2.32.3
+requests==2.33.0
 snowballstemmer==2.2.0
 Sphinx==7.2.6
 sphinxcontrib-applehelp==2.0.0
